@@ -1,1 +1,1 @@
-Welcome to the praxio wiki!
+Welcome to the Praxio wiki!
